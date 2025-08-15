@@ -1,0 +1,79 @@
+/* CSS principal para Imperatec - Design moderno, responsivo e com ícones */
+body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; background: #f6f8fa; color: #222; }
+header { background: #003366; color: #fff; }
+.top-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 8px 32px; font-size: 14px; background: #0055a5; }
+.top-bar span { margin-right: 16px; }
+.top-bar .orcamento { margin-left: auto; font-weight: bold; }
+nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 32px; }
+nav .logo { font-weight: bold; font-size: 22px; letter-spacing: 2px; }
+nav ul { display: flex; gap: 24px; list-style: none; margin: 0; padding: 0; }
+nav ul li a { color: #fff; text-decoration: none; font-weight: 500; transition: color .2s; }
+nav ul li a:hover { color: #ff8000; }
+nav .btn { background: #ff8000; color: #fff; padding: 8px 20px; border-radius: 4px; text-decoration: none; font-weight: bold; transition: background .2s; }
+nav .btn:hover { background: #ff9900; }
+.hero { background: linear-gradient(135deg, #0055a5 60%, #ff8000 100%); color: #fff; padding: 64px 0; display: flex; justify-content: space-between; }
+.hero-content { max-width: 600px; margin-left: 32px; }
+.hero-content h1 { font-size: 38px; margin-bottom: 16px; }
+.hero-content h1 span { color: #ff8000; }
+.hero-content p { font-size: 18px; margin-bottom: 24px; }
+.hero-buttons { display: flex; gap: 16px; }
+.btn { background: #ff8000; color: #fff; padding: 12px 32px; border-radius: 4px; text-decoration: none; font-weight: bold; border: none; cursor: pointer; transition: background .2s; }
+.btn:hover { background: #ff9900; }
+.btn-outline { border: 2px solid #fff; color: #fff; padding: 12px 32px; border-radius: 4px; text-decoration: none; font-weight: bold; background: transparent; cursor: pointer; transition: background .2s, color .2s; }
+.btn-outline:hover { background: #fff; color: #003366; }
+.hero-form { background: #fff; color: #003366; padding: 32px; border-radius: 8px; max-width: 400px; margin-right: 32px; box-shadow: 0 4px 24px rgba(0,0,0,.08); }
+.hero-form h2 { margin-bottom: 16px; font-size: 20px; }
+.hero-form input, .hero-form textarea { width: 100%; margin-bottom: 12px; padding: 10px; border-radius: 4px; border: 1px solid #ccc; font-size: 15px; }
+.hero-form button { width: 100%; }
+.form-info { font-size: 12px; color: #888; }
+.stats, .features { display: flex; justify-content: center; gap: 32px; margin: 32px 0; }
+.stats .stat, .features .feature { background: #fff; border-radius: 8px; padding: 24px; text-align: center; box-shadow: 0 2px 12px rgba(0,0,0,.06); min-width: 120px; }
+.stats .stat .icon, .features .feature .icon { font-size: 32px; margin-bottom: 8px; color: #0055a5; }
+.stats .stat .label { font-size: 16px; color: #888; }
+.stats .stat .value { font-size: 28px; font-weight: bold; color: #ff8000; }
+.section-title { text-align: center; font-size: 32px; font-weight: bold; color: #003366; margin: 48px 0 24px; }
+.services { display: flex; justify-content: center; gap: 32px; margin-bottom: 32px; }
+.service-card { background: #fff; border-radius: 8px; padding: 24px; box-shadow: 0 2px 12px rgba(0,0,0,.06); text-align: center; min-width: 220px; }
+.service-card .icon { font-size: 32px; color: #0055a5; margin-bottom: 8px; }
+.service-card ul { text-align: left; margin: 16px 0; padding-left: 20px; }
+.service-card ul li { font-size: 15px; color: #333; margin-bottom: 4px; }
+.special-services { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-bottom: 32px; }
+.special-service { background: #f6f8fa; border-radius: 6px; padding: 12px 20px; font-size: 15px; color: #003366; box-shadow: 0 1px 6px rgba(0,0,0,.04); }
+.cta { background: #0055a5; color: #fff; border-radius: 8px; padding: 32px; text-align: center; margin: 32px auto; max-width: 600px; }
+.cta .btn { margin-top: 16px; }
+.portfolio-stats { display: flex; justify-content: center; gap: 32px; margin-bottom: 32px; }
+.portfolio-stats .stat { text-align: center; }
+.portfolio-stats .stat .value { font-size: 24px; font-weight: bold; color: #ff8000; }
+.portfolio-cards { display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; margin-bottom: 32px; }
+.portfolio-card { background: #fff; border-radius: 8px; box-shadow: 0 2px 12px rgba(0,0,0,.06); padding: 16px; width: 280px; }
+.portfolio-card img { width: 100%; height: 160px; object-fit: cover; border-radius: 6px; margin-bottom: 12px; }
+.portfolio-card h3 { font-size: 18px; color: #003366; margin-bottom: 8px; }
+.portfolio-card p { font-size: 14px; color: #555; margin-bottom: 8px; }
+.timeline { max-width: 700px; margin: 0 auto 32px; position: relative; }
+.timeline-step { display: flex; align-items: center; margin-bottom: 32px; }
+.timeline-step .circle { width: 40px; height: 40px; background: #ff8000; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 18px; margin-right: 16px; }
+.timeline-step .content { background: #fff; border-radius: 8px; padding: 16px; box-shadow: 0 2px 12px rgba(0,0,0,.06); }
+.contact-section { background: linear-gradient(135deg, #0055a5 60%, #ff8000 100%); color: #fff; padding: 48px 0; }
+.contact-container { display: flex; flex-wrap: wrap; justify-content: center; gap: 32px; }
+.contact-form, .contact-info { background: #fff; color: #003366; border-radius: 8px; padding: 32px; box-shadow: 0 4px 24px rgba(0,0,0,.08); min-width: 320px; }
+.contact-form h2 { margin-bottom: 16px; font-size: 20px; }
+.contact-form input, .contact-form textarea { width: 100%; margin-bottom: 12px; padding: 10px; border-radius: 4px; border: 1px solid #ccc; font-size: 15px; }
+.contact-form button { width: 100%; }
+.contact-info .info-item { display: flex; align-items: center; margin-bottom: 16px; }
+.contact-info .icon { font-size: 24px; color: #ff8000; margin-right: 12px; }
+.contact-info .label { font-weight: bold; margin-right: 8px; }
+.contact-info .value { font-size: 16px; }
+.whatsapp-btn { position: fixed; bottom: 24px; right: 24px; z-index: 999; }
+footer { background: #003366; color: #fff; padding: 32px 0 16px; }
+.footer-container { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px; max-width: 1200px; margin: 0 auto; }
+.footer-section { min-width: 220px; margin-bottom: 16px; }
+.footer-section h4 { font-size: 16px; font-weight: bold; margin-bottom: 8px; }
+.footer-section ul { list-style: none; padding: 0; margin: 0; }
+.footer-section ul li { font-size: 14px; margin-bottom: 4px; }
+.footer-bottom { border-top: 1px solid #fff2; padding-top: 12px; text-align: center; font-size: 13px; color: #bbb; }
+@media (max-width: 900px) {
+  .hero { flex-direction: column; align-items: center; }
+  .hero-content, .hero-form { margin: 0; max-width: 100%; }
+  .stats, .features, .services, .portfolio-stats, .portfolio-cards, .special-services, .contact-container, .footer-container { flex-direction: column; align-items: center; gap: 16px; }
+  nav { flex-direction: column; gap: 12px; }
+}
